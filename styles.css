@@ -1,0 +1,89 @@
+:root {
+    font-family: Inter, system-ui, Segoe UI, Roboto, Arial, sans-serif
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: #f3f4f6;
+    margin: 0
+}
+
+.card {
+    background: #fff;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    width: 760px;
+    max-width: 96%
+}
+
+h1 {
+    margin: 0 0 12px;
+    font-size: 20px
+}
+
+form .row {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 12px
+}
+
+form .col {
+    flex: 1
+}
+
+label {
+    display: block;
+    font-size: 12px;
+    color: #333;
+    margin-bottom: 6px
+}
+
+input[type=text],
+input[type=date],
+select {
+    width: 85%;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-top: 10px
+}
+
+button {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 0;
+    background: #0066cc;
+    color: #fff;
+    cursor: pointer
+}
+
+button.secondary {
+    background: #6b7280
+}
+
+button.hidden {
+    background: #28de28
+}
+
+.muted {
+    font-size: 13px;
+    color: #4b5563
+}
+
+.success {
+    background: #ecfdf5;
+    border: 1px solid #bbf7d0;
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 12px
+}

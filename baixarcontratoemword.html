@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Formulário do Contrato</title>
+  <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+  <div class="card">
+    <h1>Baixar Contrato Fictício com Dados do Formulário (Teste)</h1>
+    <form id="admissaoForm" autocomplete="off">
+      <div class="row">
+        <div class="col">
+          <label for="nome_usuario">Nome</label>
+          <input id="nome_usuario" type="text" class="somente-letras" placeholder="Nome" maxlength="30" required>
+        </div>
+        <div class="col">
+          <label for="sobrenome_usuario">Sobrenome</label>
+          <input id="sobrenome_usuario" type="text" class="somente-letras" placeholder="Sobrenome" maxlength="50" required>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col">
+          <label for="rg_usuario">RG</label>
+          <input id="rg_usuario" type="text" placeholder="RG" class="somente-numeros" minlength="5" maxlength="10" required>
+        </div>
+        <div class="col">
+          <label for="cpf_usuario">CPF</label>
+          <input id="cpf_usuario" type="text" placeholder="CPF" class="somente-numeros" minlength="11" maxlength="11" required>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col">
+          <label for="empresa_usuario">Empresa</label>
+          <select id="empresa_usuario" required>
+            <option value="">-- selecione --</option>
+            <option>Empresa Alpha</option>
+            <option>Beta Comércio</option>
+            <option>Gamma Tecnologia</option>
+            <option>Delta Serviços</option>
+            <option>Epsilon Indústria</option>
+          </select>
+        </div>
+        <div class="col">
+          <label for="loja">Estado (UF)</label>
+          <select id="loja" required>
+            <option value="">-- selecione --</option>
+            <option>Acre</option>
+            <option>Alagoas</option>
+            <option>Amapá</option>
+            <option>Amazonas</option>
+            <option>Bahia</option>
+            <option>Ceará</option>
+            <option>Distrito Federal</option>
+            <option>Espírito Santo</option>
+            <option>Goiás</option>
+            <option>Maranhão</option>
+            <option>Mato Grosso</option>
+            <option>Mato Grosso do Sul</option>
+            <option>Minas Gerais</option>
+            <option>Pará</option>
+            <option>Paraíba</option>
+            <option>Paraná</option>
+            <option>Pernambuco</option>
+            <option>Piauí</option>
+            <option>Rio de Janeiro</option>
+            <option>Rio Grande do Norte</option>
+            <option>Rio Grande do Sul</option>
+            <option>Rondônia</option>
+            <option>Roraima</option>
+            <option>Santa Catarina</option>
+            <option>São Paulo</option>
+            <option>Sergipe</option>
+            <option>Tocantins</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col">
+          <label for="admissao_usuario">Data do Contrato</label>
+          <input id="admissao_usuario" type="date" min="2000-01-01" max="9999-12-31" required>
+        </div>
+        <div class="col">
+          <label for="matricula_usuario">Matrícula</label>
+          <input id="matricula_usuario" type="text" placeholder="(Gerada Automaticamente)" disabled style="background:#f9fafb">
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="baixardocBtn" type="button" style="display: none" class="hidden">Baixar Doc</button>
+        <button id="concluirBtn" type="submit">Concluir</button>
+        <button id="limparBtn" type="button" class="secondary">Limpar</button>
+        <div class="muted">Após concluir os campos ficarão não editáveis e a matrícula será gerada.</div>
+      </div>
+
+      <div id="msg" style="display:none" class="success"></div>
+    </form>
+  </div>
+  <script src="functionbaixardoc.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
